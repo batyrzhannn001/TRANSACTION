@@ -1,4 +1,4 @@
-﻿Transaction ID,Sender account / entity,Receiver account / entity,Amount,Currency,Date and time,Transaction type,City / location,Risk score (0-100),Risk level,Triggered rule names,Rule explanations,Review status,Analyst note,Investigation case IDs
+﻿transaction_id,Sender account / entity,Receiver account / entity,Amount,Currency,Date and time,Transaction type,City / location,risk_score (0-100),Risk level,Triggered rule names,Rule explanations,Review status,Analyst note,Investigation case IDs
 T000001,ACC0041,ACC0145,2670,UNSPECIFIED,2026-11-01 00:25,transfer,Алматы,5,LOW,Night activity,Transfer during night hours (0:00 local).,New,,
 T000002,ACC0181,ACC0006,4010,UNSPECIFIED,2026-11-01 01:36,transfer,Астана,5,LOW,Night activity,Transfer during night hours (1:00 local).,New,,
 T000003,ACC0107,ACC0049,4500,UNSPECIFIED,2026-11-01 07:41,transfer,Алматы,0,LOW,,,New,,
