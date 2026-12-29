@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRACE Lite</title>
+  <link rel="icon" href="data:,">
+  <!-- ВНЕШНИЙ ВИД -->
+  <link rel="stylesheet" href="css/theme.css">      <!-- цвета и шрифты -->
+  <link rel="stylesheet" href="css/layout.css">     <!-- расположение: шапка, меню, сетки -->
+  <link rel="stylesheet" href="css/components.css"> <!-- кнопки, карточки, таблицы -->
+  <link rel="stylesheet" href="css/geo.css">
+  <link rel="stylesheet" href="css/ai-assistant.css">
+  <link rel="stylesheet" href="css/investigation.css">
+  <link rel="stylesheet" href="css/smart-search.css">
+</head>
+<body>
+  <header id="topbar">
+    <a class="logo" href="#dashboard">◈ TRACE<span>//LITE</span></a>
+    <div class="status"><button id="smart-search-trigger" class="smart-search-trigger" type="button" aria-label="Open smart search">⌕ <span>Search anything...</span><kbd>Ctrl K</kbd></button><span id="ds-name">No dataset</span><span id="ds-count" class="chip">0 txns</span><span class="user">◉ Analyst</span></div>
+  </header>
+  <nav id="menu">
+    <a href="#dashboard">Dashboard</a>
+    <a href="#upload">Upload Data</a>
+    <a href="#transactions">Transactions</a>
+    <a href="#risk">Risk Analysis</a>
+    <a href="#network">Network Graph</a>
+    <a href="#geo">TRACE Geo</a>
+    <a href="#reports">Reports</a>
+    <a href="#settings">Settings</a>
+    <a href="#investigation">Investigation</a>
+  </nav>
+  <main>
+    <div id="message" role="alert" hidden></div>
+    <div id="page"></div>
+  </main>
+  <div id="panel" hidden></div>
+
+  <!-- ЧУЖИЕ БИБЛИОТЕКИ (не редактировать) -->
+  <script src="lib/papaparse.js"></script>
+  <script src="lib/chart.js"></script>
+  <script src="lib/cytoscape.js"></script>
+  <script src="lib/jspdf.js"></script>
+  <script src="lib/jspdf-autotable.js"></script>
+
+  <!-- НАШ КОД: порядок важен -->
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/rules/large-amount.js"></script>
+  <script src="js/rules/high-frequency.js"></script>
+  <script src="js/rules/rapid-transfers.js"></script>
+  <script src="js/rules/unusual-behaviour.js"></script>
+  <script src="js/rules/many-to-one.js"></script>
+  <script src="js/rules/new-relationship.js"></script>
+  <script src="js/rules/unusual-pattern.js"></script>
+  <script src="js/rules/circular-transfers.js"></script>
+  <script src="js/rules/extended.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/human-explainer.js"></script>
+  <script src="js/csv.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/sample-data.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/pages/upload.js"></script>
+  <script src="js/pages/transactions.js"></script>
+  <script src="js/pages/details.js"></script>
+  <script src="js/pages/risk.js"></script>
+  <script src="js/pages/network.js"></script>
+  <script src="js/pages/reports.js"></script>
+  <script src="js/pages/settings.js"></script>
+  <script src="js/pages/geo.js"></script>
+  <script src="js/pages/investigation.js"></script>
+  <script src="js/smart-search.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/ai-assistant.js"></script>
+</body>
+</html>
