@@ -61,4 +61,4 @@ data/                 пример CSV для загрузки
 - Так как в исходном проекте нет отдельного справочника счетов, банковских названий или стран, сущности формируются из реальных полей транзакций; несуществующие реквизиты не генерируются.
 link to site:https://batyrzhannn001.github.io/TRANSACTION/
 description:[Trace-Lite-bystryj-skrining-perevodov-bez-peredachi-syryh-dannyh.pdf](https://github.com/user-attachments/files/36969011/Trace-Lite-bystryj-skrining-perevodov-bez-peredachi-syryh-dannyh.pdf)
-link to video:
+ 
