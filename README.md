@@ -62,6 +62,7 @@ data/                 пример CSV для загрузки
 - Экспорт кейса формирует JSON и PDF. Граф строится по закреплённым транзакциям, используя Cytoscape.
 - CSV отчёт использует человекочитаемые заголовки колонок, отдельные поля для сработавших правил/объяснений, статуса проверки и заметки аналитика.
 - Так как в исходном проекте нет отдельного справочника счетов, банковских названий или стран, сущности формируются из реальных полей транзакций; несуществующие реквизиты не генерируются.
+
 link to site:https://batyrzhannn001.github.io/TRANSACTION/
 description:[Trace-Lite-bystryj-skrining-perevodov-bez-peredachi-syryh-dannyh.pdf](https://github.com/user-attachments/files/36969011/Trace-Lite-bystryj-skrining-perevodov-bez-peredachi-syryh-dannyh.pdf)
  
